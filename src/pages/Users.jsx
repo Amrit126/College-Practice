@@ -49,8 +49,6 @@ function Users() {
       <h3>{user.name}</h3>
       <p>Username: @{user.username}</p>
       <p>Email: {user.email}</p>
-      <p>Age: {user.age}</p>
-      <p>Gender: {user.gender}</p>
       <p>Department: {user.department}</p>
       <p>Country: {user.country}</p>
       <p>Phone: {user.phone}</p>

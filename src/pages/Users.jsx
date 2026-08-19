@@ -49,18 +49,7 @@ function Users() {
       <h3>{user.name}</h3>
       <p>Username: @{user.username}</p>
       <p>Email: {user.email}</p>
-      <p>Department: {user.department}</p>
-      <p>Country: {user.country}</p>
-      <p>Phone: {user.phone}</p>
-      <p>Status: {user.active ? "Active" : "Inactive"}</p>
-      <p>Newsletter: {user.newsletter ? "Subscribed" : "Not subscribed"}</p>
-
-      <div>
-        <strong>Skills:</strong>
-        {user.skills.map((skill) => (
-          <span key={skill}>{skill}</span>
-        ))}
-      </div>
+      
     </div>
   ))}
     </div>
